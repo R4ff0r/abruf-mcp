@@ -1,0 +1,16 @@
+{
+  "name": "abruf-mcp",
+  "version": "1.0.0",
+  "description": "MCP-Server (Streamable HTTP) zum Abrufen öffentlicher Webseiten für die Wettentracker-Aufgaben",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.0",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3.25.0"
+  }
+}
